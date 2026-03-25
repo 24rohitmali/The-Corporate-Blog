@@ -1,0 +1,165 @@
+/* =========================
+   SETTINGS PANEL CONTAINER
+========================= */
+
+.tcb-settings-panel {
+  width: 100%;
+  max-width: 420px;
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  font-family: Arial, sans-serif;
+}
+
+/* =========================
+   TITLE
+========================= */
+
+.tcb-settings-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+/* =========================
+   SUB SECTION TITLE
+========================= */
+
+.tcb-settings-subtitle {
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 22px;
+  margin-bottom: 10px;
+  color: #374151;
+}
+
+/* =========================
+   ROW
+========================= */
+
+.tcb-settings-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+/* =========================
+   LABEL
+========================= */
+
+.tcb-settings-row label {
+  font-size: 14px;
+  color: #374151;
+}
+
+/* =========================
+   SELECT INPUT
+========================= */
+
+.tcb-settings-row select {
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  background: white;
+  cursor: pointer;
+}
+
+/* =========================
+   COLOR INPUT
+========================= */
+
+.tcb-settings-row input[type="color"] {
+  width: 40px;
+  height: 28px;
+  border: none;
+  cursor: pointer;
+}
+
+/* =========================
+   CHECKBOX
+========================= */
+
+.tcb-settings-row input[type="checkbox"] {
+  margin-right: 6px;
+  cursor: pointer;
+}
+
+/* =========================
+   HOVER EFFECTS
+========================= */
+
+.tcb-settings-row select:hover {
+  border-color: #3b82f6;
+}
+
+
+
+.settings-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.settings-modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/* =========================
+   FLOATING SETTINGS PANEL
+========================= */
+
+.tcb-floating-panel{
+  position: fixed;
+  right: 20px;
+  top: 80px;
+  width: 360px;
+  max-height: 85vh;
+  overflow-y: auto;
+  z-index: 9999;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* =========================
+   SAVE BUTTON CONTAINER
+========================= */
+
+.tcb-settings-save{
+  margin-top: 20px;
+  padding-top: 10px;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* =========================
+   SAVE BUTTON
+========================= */
+
+.tcb-save-btn{
+  width: 100%;
+  padding: 10px 14px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.tcb-save-btn:hover{
+  background: #1d4ed8;
+}
+

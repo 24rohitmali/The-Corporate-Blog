@@ -1,0 +1,185 @@
+/* [project]/styles/globals.css [app-client] (css) */
+body {
+  color: #222;
+  background: #f8f9fa;
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
+
+h1 {
+  color: #0070f3;
+}
+
+a {
+  color: #0070f3;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.tcb-auth-page {
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 32px;
+  display: flex;
+}
+
+.tcb-auth-card {
+  background: #fff;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 520px;
+  padding: 40px;
+  box-shadow: 0 12px 30px #0000001f;
+}
+
+.tcb-auth-title {
+  text-align: center;
+  color: #1a237e;
+  margin-bottom: 28px;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.tcb-auth-form {
+  flex-direction: column;
+  gap: 14px;
+  display: flex;
+}
+
+.tcb-auth-input {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: .95rem;
+  transition: border .2s;
+}
+
+.tcb-auth-input:focus {
+  border-color: #0070f3;
+  outline: none;
+}
+
+.tcb-auth-grid {
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  display: grid;
+}
+
+.tcb-auth-textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.tcb-auth-checkbox-row {
+  align-items: center;
+  gap: 8px;
+  font-size: .9rem;
+  display: flex;
+}
+
+.tcb-auth-view {
+  color: #0070f3;
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-size: .85rem;
+}
+
+.tcb-auth-view:hover {
+  text-decoration: underline;
+}
+
+.tcb-auth-policy-box {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  max-height: 160px;
+  padding: 12px;
+  font-size: .85rem;
+  overflow-y: auto;
+}
+
+.tcb-auth-button {
+  color: #fff;
+  cursor: pointer;
+  background: linear-gradient(90deg, #0070f3, #005bb5);
+  border: none;
+  border-radius: 8px;
+  margin-top: 8px;
+  padding: 12px;
+  font-weight: 600;
+}
+
+.tcb-auth-button:hover {
+  background: linear-gradient(90deg, #005bb5, #0070f3);
+}
+
+.login-page {
+  background-image: url("/images/loginpage.jpeg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  display: flex;
+}
+
+.login-container {
+  background-blend-mode: overlay;
+  background-color: #ffffffd9;
+  background-image: url("/images/loginpage.jpeg");
+  background-position: center;
+  background-size: cover;
+  border-radius: 10px;
+  width: 350px;
+  padding: 40px;
+  box-shadow: 0 10px 30px #000c;
+}
+
+.register-page {
+  background-image: url("/images/register.webp");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  display: flex;
+}
+
+.welcome-page {
+  background-image: linear-gradient(#ffffffb3, #ffffffb3), url("/images/front.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  display: flex;
+}
+
+.register-container {
+  background-blend-mode: overlay;
+  background-color: #ffffff80;
+  background-image: url("/images/register.webp");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.center-content {
+  text-align: center;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  display: flex;
+}
+
+/*# sourceMappingURL=styles_globals_9fb35f7d.css.map*/

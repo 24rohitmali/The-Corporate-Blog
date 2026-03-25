@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":["file:///R:/Bluestock/bluestock2/tcb/app/page.tsx"],"sourcesContent":["import Link from \"next/link\";\nimport \"../styles/components/blog.css\";\n\nexport default function Home() {\n  return (\n    <main className=\"tcb-blog-main tcb-main-centered\">\n      <h1 className=\"tcb-blog-title\">Welcome to TCB Blog Platform</h1>\n      <p className=\"tcb-blog-desc\">This is your homepage. Visit the <Link href=\"/blog\">Blog</Link> to get started.</p>\n      <div className=\"tcb-blog-about\">\n        <strong>Features:</strong> Modern Next.js + Express blog, sample posts, settings panel, and more. Use the Blog link above to explore.\n      </div>\n    </main>\n  );\n}\n"],"names":[],"mappings":";;;;;AAAA;;;;AAGe,SAAS;IACtB,qBACE,8OAAC;QAAK,WAAU;;0BACd,8OAAC;gBAAG,WAAU;0BAAiB;;;;;;0BAC/B,8OAAC;gBAAE,WAAU;;oBAAgB;kCAAiC,8OAAC,0LAAI;wBAAC,MAAK;kCAAQ;;;;;;oBAAW;;;;;;;0BAC5F,8OAAC;gBAAI,WAAU;;kCACb,8OAAC;kCAAO;;;;;;oBAAkB;;;;;;;;;;;;;AAIlC"}}]
+}

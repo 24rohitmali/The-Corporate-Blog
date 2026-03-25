@@ -1,0 +1,45 @@
+{
+  "name": "tcb-blog",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "app",
+    "src"
+  ],
+  "scripts": {
+    "dev:frontend": "next dev --turbo",
+    "dev:backend": "ts-node-dev src/server.ts",
+    "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\"",
+    "lint": "eslint . --ext .ts,.tsx",
+    "format": "prettier --write .",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@types/cookie-parser": "^1.4.10",
+    "@types/cors": "^2.8.19",
+    "@types/express": "latest",
+    "@types/jest": "latest",
+    "@types/node": "latest",
+    "concurrently": "latest",
+    "eslint": "latest",
+    "jest": "latest",
+    "prettier": "latest",
+    "ts-jest": "latest",
+    "ts-node-dev": "latest",
+    "typescript": "latest"
+  },
+  "dependencies": {
+    "@prisma/client": "latest",
+    "bcryptjs": "latest",
+    "cookie-parser": "latest",
+    "cors": "latest",
+    "express": "latest",
+    "helmet": "latest",
+    "jsonwebtoken": "latest",
+    "next": "^16.1.6",
+    "prisma": "latest",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "zod": "latest"
+  }
+}

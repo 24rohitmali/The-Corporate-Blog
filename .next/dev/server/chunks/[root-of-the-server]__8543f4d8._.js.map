@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 46, "column": 0}, "map": {"version":3,"sources":["file:///R:/Bluestock/bluestock2/tcb/app/api/posts/route.ts"],"sourcesContent":["// API route for posts (GET, POST, PUT)\nimport { NextRequest, NextResponse } from 'next/server';\n\nexport async function GET(req: NextRequest) {\n  // TODO: Fetch posts\n  return NextResponse.json({ message: 'Get posts' });\n}\n\nexport async function POST(req: NextRequest) {\n  // TODO: Create post\n  return NextResponse.json({ message: 'Create post' });\n}\n\nexport async function PUT(req: NextRequest) {\n  // TODO: Update post\n  return NextResponse.json({ message: 'Update post' });\n}\n"],"names":[],"mappings":";;;;;;;;AAAA,uCAAuC;AACvC;;AAEO,eAAe,IAAI,GAAgB;IACxC,oBAAoB;IACpB,OAAO,gJAAY,CAAC,IAAI,CAAC;QAAE,SAAS;IAAY;AAClD;AAEO,eAAe,KAAK,GAAgB;IACzC,oBAAoB;IACpB,OAAO,gJAAY,CAAC,IAAI,CAAC;QAAE,SAAS;IAAc;AACpD;AAEO,eAAe,IAAI,GAAgB;IACxC,oBAAoB;IACpB,OAAO,gJAAY,CAAC,IAAI,CAAC;QAAE,SAAS;IAAc;AACpD"}}]
+}

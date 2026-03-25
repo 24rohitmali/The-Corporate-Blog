@@ -1,0 +1,16 @@
+{
+  "/admin/authors/page": "app/admin/authors/page.js",
+  "/admin/dashboard/page": "app/admin/dashboard/page.js",
+  "/admin/my-blogs/page": "app/admin/my-blogs/page.js",
+  "/admin/posts/create/page": "app/admin/posts/create/page.js",
+  "/admin/posts/page": "app/admin/posts/page.js",
+  "/admin/users/page": "app/admin/users/page.js",
+  "/author/create-post/page": "app/author/create-post/page.js",
+  "/author/dashboard/page": "app/author/dashboard/page.js",
+  "/author/my-posts/page": "app/author/my-posts/page.js",
+  "/blog/page": "app/blog/page.js",
+  "/login/page": "app/login/page.js",
+  "/page": "app/page.js",
+  "/register/page": "app/register/page.js",
+  "/register/password/page": "app/register/password/page.js"
+}

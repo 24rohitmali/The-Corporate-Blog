@@ -1,0 +1,22 @@
+[00:00:48.374] Server  LOG     ✓ Ready in 35.6s
+[00:00:51.625] Server  LOG     ○ Compiling / ...
+[00:00:55.408] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:55.446] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:55.446] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:55.826] Server  ERROR   SyntaxError: Unexpected non-whitespace character after JSON at position 22 (line 3 column 2)
+[00:00:55.869] Server  ERROR   ⨯ "unhandledRejection:" SyntaxError: Unexpected non-whitespace character after JSON at position 22 (line 3 column 2)
+[00:00:55.892] Server  ERROR   ⨯ "unhandledRejection: " SyntaxError: Unexpected non-whitespace character after JSON at position 22 (line 3 column 2)
+[00:00:55.945] Server  ERROR   SyntaxError: Unexpected non-whitespace character after JSON at position 22 (line 3 column 2)
+[00:00:55.962] Server  ERROR   ⨯ "unhandledRejection:" SyntaxError: Unexpected non-whitespace character after JSON at position 22 (line 3 column 2)
+[00:00:55.985] Server  ERROR   ⨯ "unhandledRejection: " SyntaxError: Unexpected non-whitespace character after JSON at position 22 (line 3 column 2)
+[00:00:56.017] Server  ERROR   SyntaxError: Unexpected non-whitespace character after JSON at position 22 (line 3 column 2)
+[00:00:56.041] Server  ERROR   ⨯ "unhandledRejection:" SyntaxError: Unexpected non-whitespace character after JSON at position 22 (line 3 column 2)
+[00:00:56.060] Server  ERROR   ⨯ "unhandledRejection: " SyntaxError: Unexpected non-whitespace character after JSON at position 22 (line 3 column 2)
+[00:01:49.275] Server  ERROR   SyntaxError: Unexpected non-whitespace character after JSON at position 22 (line 3 column 2)
+[00:01:49.293] Server  ERROR   ⨯ "unhandledRejection:" SyntaxError: Unexpected non-whitespace character after JSON at position 22 (line 3 column 2)
+[00:01:49.313] Server  ERROR   ⨯ "unhandledRejection: " SyntaxError: Unexpected non-whitespace character after JSON at position 22 (line 3 column 2)
+[00:01:49.315] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:05:26.528] Server  ERROR   SyntaxError: Unexpected non-whitespace character after JSON at position 22 (line 3 column 2)
+[00:05:26.543] Server  ERROR   ⨯ "unhandledRejection:" SyntaxError: Unexpected non-whitespace character after JSON at position 22 (line 3 column 2)
+[00:05:26.558] Server  ERROR   ⨯ "unhandledRejection: " SyntaxError: Unexpected non-whitespace character after JSON at position 22 (line 3 column 2)
+[00:05:26.562] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
